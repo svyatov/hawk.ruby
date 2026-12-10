@@ -12,4 +12,4 @@ gem "rbs", "~> 4.2", require: false
 gem "rubocop", "~> 1.93.0", require: false
 gem "simplecov", "~> 1.3.2", require: false
 gem "steep", "~> 2.1", require: false
-gem "yard", "~> 0.9.45", require: false
+gem "yard", "~> 0.9.46", require: false
